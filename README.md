@@ -1,6 +1,12 @@
 # IA — Aprendizaje Automático (Labs y Proyectos)
 
-Colección de laboratorios, notebooks de estudio y proyectos de la asignatura **Inteligencia Artificial y Aprendizaje Automático** (Python, Jupyter Notebook, Keras/Deep Learning).
+> **Proyecto académico.** Colección de laboratorios, notebooks de estudio y proyectos de la asignatura **Inteligencia Artificial y Aprendizaje Automático** (Python, Jupyter Notebook, Keras/Deep Learning), desarrollados con fines educativos.
+
+## Descargas
+
+El paquete entregable del segundo proyecto se distribuye como asset en [Releases](https://github.com/Jrgil20/IA-AprendizajeAutomatico_Labs/releases/latest):
+
+- `Proy2_28059781_30175126.tar.xz` — código fuente, modelo DQN entrenado, notebooks e informes del Proyecto 2 (Connect6, MCTS + DQN).
 
 ## Índice de Contenidos
 
@@ -14,7 +20,7 @@ Colección de laboratorios, notebooks de estudio y proyectos de la asignatura **
 | [`Lab6_CNN/`](Lab6_CNN/) | Redes neuronales convolucionales (CNN). |
 | [`Lab7_Seq2Seq/`](Lab7_Seq2Seq/) | Modelo Sequence-to-Sequence traductor de fechas (`traductorDeFecha.ipynb`). |
 | [`Proyecto1/`](Proyecto1/) | Primer proyecto de la asignatura con sus datasets y enunciado en PDF. |
-| [`proyecto2/`](proyecto2/) | Segundo proyecto: agente para **Connect6** combinando MCTS y Aprendizaje por Refuerzo Profundo (DQN, `dqn_model.keras`, notebooks de entrenamiento en Colab e informe en PDF/HTML). |
+| [`proyecto2/`](proyecto2/) | Segundo proyecto: agente para **Connect6** combinando MCTS y Aprendizaje por Refuerzo Profundo (DQN, `dqn_model.keras`, notebooks de entrenamiento en Colab e informe en PDF/HTML). El paquete comprimido se descarga desde [Releases](https://github.com/Jrgil20/IA-AprendizajeAutomatico_Labs/releases/latest). |
 | [`EstudioExamen/`](EstudioExamen/) | Material de repaso y ejercicios de preparación para exámenes (`estudio_examen.ipynb`, `estudio_examen.py`). |
 
 ## Licencia
